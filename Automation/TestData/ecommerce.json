@@ -1,0 +1,16 @@
+{
+    "login":
+    {
+       "username" :"maruthikishore751@gamil.com",
+       "password":"kishore"
+    },
+    "Register":
+    {
+        "Firstname": "Kishore",
+        "Lastname": "M",
+        "Email": "kish@gamil.com",
+        "Phoneno": "8946004177",
+        "password": "kishore",
+        "Conpassword": "kishore"
+    }
+}

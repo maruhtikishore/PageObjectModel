@@ -1,0 +1,93 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "validate-in-test-automation-website;registration-usin-pom",
+        "keyword": "Scenario",
+        "line": 19,
+        "name": "Registration usin POM",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 531748699
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 4159751800
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 20,
+            "name": "I Naviagte to the URL.",
+            "match": {
+              "location": "Automation\\StepDefinition\\Register.ts:18"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 152457100
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 21,
+            "name": "Assert Title and URL and took Screenshot",
+            "match": {
+              "location": "Automation\\StepDefinition\\Register.ts:22"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 4023048600
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 22,
+            "name": "Click on the Register Button",
+            "match": {
+              "location": "Automation\\StepDefinition\\Register.ts:28"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 310093799
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [
+          {
+            "name": "@E2E",
+            "line": 1
+          },
+          {
+            "name": "@RegisterPOM",
+            "line": 18
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "validate-in-test-automation-website",
+    "line": 3,
+    "keyword": "Feature",
+    "name": "Validate in Test automation website",
+    "tags": [
+      {
+        "name": "@E2E",
+        "line": 1
+      }
+    ],
+    "uri": "Automation\\FeatureFiles\\Register.feature"
+  }
+]

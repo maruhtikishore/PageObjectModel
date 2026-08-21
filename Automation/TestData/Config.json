@@ -1,0 +1,11 @@
+{
+    "URL": {
+        "loginurl": "https://ecommerce-playground.lambdatest.io/index.php?route=account/login",
+        "Register":"https://ecommerce-playground.lambdatest.io/index.php?route=account/login"
+    },
+    "Assertion":
+    {
+        "Title":"Account Login",
+        "InitialScreenShot":"{path:'./screenshot/LoginPage.png'}"
+    }
+}
